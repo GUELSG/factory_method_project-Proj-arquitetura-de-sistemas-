@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net">
+  <diagram id="factory-method-1" name="Factory Method - Diagrama 1">
+    <mxGraphModel dx="1300" dy="730" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <!-- Interface Channel -->
+        <mxCell id="2" value="&lt;&lt;interface&gt;&gt;&lt;br&gt;Channel" style="shape=umlClass;align=center;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="300" y="50" width="140" height="60" as="geometry" />
+        </mxCell>
+
+        <!-- TCPChannel -->
+        <mxCell id="3" value="TCPChannel" style="shape=umlClass;" vertex="1" parent="1">
+          <mxGeometry x="150" y="180" width="120" height="50" as="geometry" />
+        </mxCell>
+
+        <!-- UDPChannel -->
+        <mxCell id="4" value="UDPChannel" style="shape=umlClass;" vertex="1" parent="1">
+          <mxGeometry x="450" y="180" width="120" height="50" as="geometry" />
+        </mxCell>
+
+        <!-- Implements TCP -->
+        <mxCell id="5" edge="1" parent="1" source="2" target="3" style="endArrow=block;dashed=1;endFill=0;" />
+
+        <!-- Implements UDP -->
+        <mxCell id="6" edge="1" parent="1" source="2" target="4" style="endArrow=block;dashed=1;endFill=0;" />
+
+        <!-- ChannelFac -->
+        <mxCell id="7" value="ChannelFac&lt;br&gt;+ create(): Channel" style="shape=umlClass;" vertex="1" parent="1">
+          <mxGeometry x="300" y="300" width="160" height="70" as="geometry" />
+        </mxCell>
+
+        <!-- TCPChannelFac -->
+        <mxCell id="8" value="TCPChannelFac" style="shape=umlClass;" vertex="1" parent="1">
+          <mxGeometry x="150" y="420" width="120" height="50" as="geometry" />
+        </mxCell>
+
+        <!-- UDPChannelFac -->
+        <mxCell id="9" value="UDPChannelFac" style="shape=umlClass;" vertex="1" parent="1">
+          <mxGeometry x="450" y="420" width="120" height="50" as="geometry" />
+        </mxCell>
+
+        <!-- Extends TCPChannelFac -->
+        <mxCell id="10" edge="1" parent="1" source="7" target="8" style="endArrow=block;endFill=0;" />
+
+        <!-- Extends UDPChannelFac -->
+        <mxCell id="11" edge="1" parent="1" source="7" target="9" style="endArrow=block;endFill=0;" />
+
+      </root>
+    </mxGraphModel>
+  </diagram>
+
+  <diagram id="factory-method-2" name="Factory Method - Diagrama 2">
+    <mxGraphModel dx="1300" dy="730" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <!-- Interface Channel -->
+        <mxCell id="12" value="&lt;&lt;interface&gt;&gt;&lt;br&gt;Channel&lt;br&gt;+ getMessage(): void" style="shape=umlClass;align=center;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="300" y="50" width="160" height="80" as="geometry" />
+        </mxCell>
+
+        <!-- TCPChannel -->
+        <mxCell id="13" value="TCPChannel&lt;br&gt;+ getMessage()" style="shape=umlClass;" vertex="1" parent="1">
+          <mxGeometry x="150" y="180" width="150" height="60" as="geometry" />
+        </mxCell>
+
+        <!-- UDPChannel -->
+        <mxCell id="14" value="UDPChannel&lt;br&gt;+ getMessage()" style="shape=umlClass;" vertex="1" parent="1">
+          <mxGeometry x="480" y="180" width="150" height="60" as="geometry" />
+        </mxCell>
+
+        <!-- Implements TCP -->
+        <mxCell id="15" edge="1" parent="1" source="12" target="13" style="endArrow=block;dashed=1;endFill=0;" />
+
+        <!-- Implements UDP -->
+        <mxCell id="16" edge="1" parent="1" source="12" target="14" style="endArrow=block;dashed=1;endFill=0;" />
+
+        <!-- ChannelFactory -->
+        <mxCell id="17" value="ChannelFactory&lt;br&gt;+ create(): Channel" style="shape=umlClass;" vertex="1" parent="1">
+          <mxGeometry x="300" y="320" width="180" height="70" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
